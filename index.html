@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dailock - Destek / Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #FFF8E0 0%, #FFE8A0 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-bottom: 24px;
+        }
+        
+        .logo {
+            font-size: 48px;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        
+        h1 {
+            color: #4D3619;
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+        
+        .tagline {
+            color: #7A6340;
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 32px;
+        }
+        
+        h2 {
+            color: #4D3619;
+            font-size: 20px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        p {
+            color: #5C4A2A;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        
+        .contact-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #F2A640 0%, #E8912A 100%);
+            color: white;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(242, 166, 64, 0.4);
+        }
+        
+        .center {
+            text-align: center;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #F0E6D3;
+            padding: 16px 0;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-q {
+            color: #4D3619;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        .faq-a {
+            color: #7A6340;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        
+        .lang-btn {
+            background: none;
+            border: 2px solid #E8912A;
+            color: #E8912A;
+            padding: 8px 16px;
+            border-radius: 8px;
+            margin: 0 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+        
+        .lang-btn.active {
+            background: #E8912A;
+            color: white;
+        }
+        
+        .footer {
+            text-align: center;
+            color: #7A6340;
+            font-size: 14px;
+            margin-top: 32px;
+        }
+        
+        /* Language sections */
+        .lang-en { display: none; }
+        body.en .lang-tr { display: none; }
+        body.en .lang-en { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Language Switch -->
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+            <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+            <div class="card">
+                <div class="logo">🔒</div>
+                <h1>Dailock</h1>
+                <p class="tagline">Günde bir cümle, bir ömür hatıra.</p>
+                
+                <h2>📧 İletişim</h2>
+                <p>Sorularınız, önerileriniz veya geri bildirimleriniz için bize ulaşın:</p>
+                <div class="center">
+                    <a href="mailto:tahayildirim.b4@gmail.com" class="contact-btn">📧 E-posta Gönder</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>❓ Sık Sorulan Sorular</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Günde neden sadece 1 cümle yazabiliyorum?</div>
+                    <div class="faq-a">Dailock'un felsefesi minimal günlük tutmaktır. Tek cümle sizi düşünmeye ve günün özünü bulmaya zorlar.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Yazdığım cümleyi düzenleyebilir miyim?</div>
+                    <div class="faq-a">Hayır. Cümle kaydedildikten sonra kalıcı olarak kilitlener. Bu, anılarınızın otantik kalmasını sağlar.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Verilerim güvende mi?</div>
+                    <div class="faq-a">Evet! Tüm verileriniz cihazınızda yerel olarak saklanır. Sunucularımıza hiçbir veri gönderilmez.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Cihazımı değiştirirsem verilerim ne olur?</div>
+                    <div class="faq-a">iCloud yedekleme özelliği yakında eklenecektir. Şu an için cihaz yedeklemesi kullanmanızı öneririz.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- English Content -->
+        <div class="lang-en">
+            <div class="card">
+                <div class="logo">🔒</div>
+                <h1>Dailock</h1>
+                <p class="tagline">One sentence a day, a lifetime of memories.</p>
+                
+                <h2>📧 Contact</h2>
+                <p>For questions, suggestions, or feedback, reach out to us:</p>
+                <div class="center">
+                    <a href="mailto:tahayildirim.b4@gmail.com" class="contact-btn">📧 Send Email</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>❓ FAQ</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Why can I only write 1 sentence per day?</div>
+                    <div class="faq-a">Dailock's philosophy is minimal journaling. One sentence forces you to think and find the essence of your day.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Can I edit my sentence?</div>
+                    <div class="faq-a">No. Once saved, your sentence is permanently locked. This keeps your memories authentic.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-q">Is my data safe?</div>
+                    <div class="faq-a">Yes! All your data is stored locally on your device. No data is sent to our servers.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-q">What happens to my data if I change devices?</div>
+                    <div class="faq-a">iCloud backup feature is coming soon. For now, we recommend using device backups.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Dailock. Tüm hakları saklıdır. / All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            document.body.className = lang;
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
